@@ -17,7 +17,7 @@
   primary_sources: ["Wei et al. 2022 - arXiv:2201.11903", "Sprague et al. 2024 (To CoT or not to CoT) - arXiv:2409.12183", "Meincke et al. 2025 (Prompting Science Report 2) - arXiv:2506.07142", "OpenAI, Reasoning best practices: https://developers.openai.com/api/docs/guides/reasoning-best-practices", "Anthropic, Prompting Claude Opus 5.5 — 'effort is the main control' (added 2026-09-23): https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-5", "Anthropic, Claude prompting best practices — Claude Opus 5 over-verification note (added 2026-09-23): https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices", "Google, Gemini 3 developer guide — thinking_level replaces CoT prompting (added 2026-09-23): https://ai.google.dev/gemini-api/docs/gemini-3"]
   reproducible: yes-llm
   evidence_target: quality
-  last_verified: 2026-11-23
+  last_verified: 2026-12-07
   see: docs/08-technique-selector.md
 
 - id: few-shot-examples
@@ -30,7 +30,7 @@
   primary_sources: ["Brown et al. 2020 - arXiv:2005.14165", "Lu et al. 2021 (order sensitivity) - arXiv:2104.08786", "OpenAI, Reasoning best practices — zero-shot first on reasoning models (added 2026-09-23): https://developers.openai.com/api/docs/guides/reasoning-best-practices", "Google, Prompt design strategies — 'always include few-shot examples' (added 2026-09-23): https://ai.google.dev/gemini-api/docs/prompting-strategies", "Anthropic, Claude prompting best practices — 'Include 3–5 examples' (added 2026-09-23): https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"]
   reproducible: yes-offline
   evidence_target: cost
-  last_verified: 2026-11-23
+  last_verified: 2026-12-07
   see: docs/08-technique-selector.md
 
 - id: data-before-instruction
@@ -55,7 +55,7 @@
   primary_sources: ["Wang et al. 2022 (Self-Consistency) - arXiv:2203.11171", "Cai et al. 2026 (ARBITER: reasoning basins and majority-vote failures) - arXiv:2605.26172"]
   reproducible: yes-llm
   evidence_target: quality
-  last_verified: 2026-11-23
+  last_verified: 2026-12-07
   see: docs/08-technique-selector.md
 
 - id: take-a-deep-breath

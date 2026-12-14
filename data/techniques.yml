@@ -82,7 +82,7 @@
   scope: "none reproducible — anecdotal, model- and version-specific, does not survive model updates"
   primary_sources: ["Meincke et al. 2025 (Prompting Science Report 3: threats and tips) - arXiv:2508.00614", "Bsharat et al. 2023 (origin of the tipping principle) - arXiv:2312.16171"]
   reproducible: "no"
-  last_verified: 2026-09-04
+  last_verified: 2026-12-14
   see: FOLKLORE.md#threats-tips
 
 - id: positive-over-negative-instructions
